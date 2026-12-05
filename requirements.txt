@@ -1,0 +1,22 @@
+# Core pipeline dependencies
+numpy
+scipy
+scikit-image
+pandas
+tifffile
+imageio
+pillow
+matplotlib
+pyyaml
+tqdm
+
+# Cell segmentation / tracking
+cellpose
+
+# Web API server
+flask
+
+# Optional integrations
+stripe          # only needed for POST /api/checkout
+optuna          # only needed for src/biohack/detection_hpo.py
+ipython         # only needed for notebook display helpers in utils.py
